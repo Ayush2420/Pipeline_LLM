@@ -1,0 +1,23 @@
+.app {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #f8fafc;
+}
+
+.canvas-container {
+    flex: 1;
+    padding: 16px;
+}
+
+.submit-container {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    padding: 16px 24px;
+
+    background: #ffffff;
+    border-top: 1px solid #e5e7eb;
+    box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.04);
+}
